@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daksh Sen | Professional Website Designer & Business Strategist</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+:root{
+--bg1:#14141a;
+--bg2:#0b0c10;
+--gold:#d6b25e;
+--cream:#fbf8f1;
+--text-dark:#1c1c1c;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{
+background:linear-gradient(180deg,var(--bg1),var(--bg2));
+color:#f5f5f5;
+line-height:1.7;
+}
+
+a{text-decoration:none;color:inherit;}
+
+header{
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.92);
+position:sticky;
+top:0;
+z-index:10;
+}
+
+.logo{font-family:'Poppins';font-size:26px;font-weight:700;}
+.logo span{color:var(--gold);}
+
+nav a{margin-left:25px;color:#ccc;}
+nav a:hover{color:var(--gold);}
+
+section{padding:100px 8%;max-width:1250px;margin:auto;}
+
+h1,h2,h3{font-family:'Poppins';margin-bottom:20px;}
+h1 span,h2 span{color:var(--gold);}
+p{color:#ddd;margin-bottom:20px;}
+
+.btn{
+display:inline-block;
+padding:14px 36px;
+background:linear-gradient(135deg,var(--gold),#f0d58a);
+color:#000;
+font-weight:600;
+border-radius:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+}
+
+/* CARD */
+.card{
+background:var(--cream);
+color:var(--text-dark);
+padding:36px;
+border-radius:22px;
+transition:.4s;
+position:relative;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 30px 70px rgba(0,0,0,.45);
+}
+
+.card p,.card li{color:#222;}
+
+.price{font-size:30px;font-weight:700;color:var(--gold);margin:15px 0;}
+
+.old-price{text-decoration:line-through;color:#777;font-size:18px;}
+.discount{color:#b00000;font-weight:600;font-size:14px;}
+
+.card ul{padding-left:18px;margin:20px 0;}
+.card ul li{margin-bottom:10px;}
+
+.buy-box{
+margin-top:25px;
+padding:18px;
+background:linear-gradient(135deg,#fff4d2,#ead49a);
+border-left:5px solid var(--gold);
+border-radius:14px;
+}
+
+.buy-box p{color:#000;font-weight:600;}
+
+.whatsapp-btn{
+display:inline-block;
+padding:10px 18px;
+background:#25D366;
+color:#fff;
+font-weight:600;
+border-radius:25px;
+font-size:14px;
+}
+
+.blue{background:linear-gradient(135deg,#1e3c8a,#13255b);}
+
+.stars{color:#f4b000;font-size:18px;margin-bottom:4px;}
+.reviews{font-size:13px;color:#555;}
+
+.trust-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.trust-box{
+background:#111;
+padding:28px;
+border-radius:18px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.trust-box h3{color:var(--gold);}
+
+footer{padding:25px;text-align:center;background:#000;color:#777;}
+
+@media(max-width:768px){
+section{padding:80px 6%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Daksh <span>Sen</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#trust">Trust</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home" data-aos="fade-up">
+<h1>Complete Digital Solutions <br><span>for Your Business</span></h1>
+<p>I don’t just build websites — I help you plan, launch, and grow your business online with the right strategy.</p>
+<a href="#contact" class="btn">Start Your Project</a>
+</section>
+<section class="about-section">
+
+  <style>
+    .about-section {
+      padding: 90px 20px;
+      background: linear-gradient(145deg, #0b0b0b, #111111);
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .about-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .about-title {
+      font-size: 40px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    .about-subtitle {
+      text-align: center;
+      max-width: 720px;
+      margin: 20px auto 70px;
+      color: #b3b3b3;
+      line-height: 1.7;
+    }
+
+    .about-block {
+      margin-bottom: 70px;
+    }
+
+    .about-block h3 {
+      font-size: 28px;
+      margin-bottom: 16px;
+      color: #f5c400;
+    }
+
+    .about-block p {
+      color: #d1d1d1;
+      line-height: 1.8;
+      max-width: 850px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .service-card {
+      background: linear-gradient(145deg, #1a1a1a, #121212);
+      padding: 28px;
+      border-radius: 18px;
+      transition: 0.4s ease;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: #f5c400;
+    }
+
+    .service-card h4 {
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .service-card p {
+      color: #bfbfbf;
+      line-height: 1.6;
+    }
+
+    .process-flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .process-step {
+      background: #141414;
+      padding: 26px;
+      border-radius: 16px;
+      border-left: 4px solid #f5c400;
+    }
+
+    .process-step span {
+      font-size: 22px;
+      font-weight: 700;
+      color: #f5c400;
+    }
+
+    .process-step p {
+      margin-top: 10px;
+      color: #cfcfcf;
+      line-height: 1.6;
+    }
+
+    .value-box {
+      background: linear-gradient(145deg, #121212, #0d0d0d);
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    .value-list li {
+      margin-bottom: 14px;
+      color: #dddddd;
+      list-style: none;
+      position: relative;
+      padding-left: 22px;
+    }
+
+    .value-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #f5c400;
+    }
+
+    .cta-area {
+      text-align: center;
+      margin-top: 90px;
+    }
+
+    .cta-area h3 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .cta-area p {
+      color: #bfbfbf;
+      margin-bottom: 25px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 16px 42px;
+      background: linear-gradient(135deg, #f5c400, #ffdb4d);
+      color: #000;
+      font-weight: 600;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .cta-btn:hover {
+      transform: scale(1.05);
+      background: linear-gradient(135deg, #ffdb4d, #f5c400);
+    }
+  </style>
+
+  <div class="about-container">
+
+    <h2 class="about-title">About Me</h2>
+    <p class="about-subtitle">
+      I design professional websites and growth-driven digital strategies that help businesses build trust, convert customers, and scale online.
+    </p>
+
+    <div class="about-block">
+      <h3>Who I Am</h3>
+      <p>
+        I am a professional website designer and business growth consultant based in udaipur, Rajasthan, India.
+        I help businesses, startups, and personal brands create high-performing websites that deliver clarity, credibility, and measurable growth.
+      </p>
+    </div>
+
+    <div class="about-block">
+      <h3>What I Do</h3>
+      <div class="service-grid">
+
+        <div class="service-card">
+          <h4>Business Websites</h4>
+          <p>Conversion-focused websites built to establish trust and generate consistent leads.</p>
+        </div>
+
+        <div class="service-card">
+          <h4>Portfolio Websites</h4>
+          <p>Personal branding websites that position you as an authority in your industry.</p>
+        </div>
+
+        <div class="service-card">
+          <h4>E-Commerce Solutions</h4>
+          <p>Scalable online stores designed for smooth selling and future growth.</p>
+        </div>
+
+        <div class="service-card">
+          <h4>Business Growth Strategy</h4>
+          <p>Website planning, funnels, and digital guidance aligned with business goals.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="about-block">
+      <h3>How I Work</h3>
+      <div class="process-flow">
+
+        <div class="process-step">
+          <span>01</span>
+          <p>Understanding your business objectives and audience</p>
+        </div>
+
+        <div class="process-step">
+          <span>02</span>
+          <p>Structuring the website for clarity and conversion</p>
+        </div>
+
+        <div class="process-step">
+          <span>03</span>
+          <p>Designing and developing a responsive website</p>
+        </div>
+
+        <div class="process-step">
+          <span>04</span>
+          <p>Optimization and strategic guidance for long-term growth</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="about-block value-box">
+      <h3>What Clients Get</h3>
+      <ul class="value-list">
+        <li>Professional online presence that builds credibility</li>
+        <li>Growth-focused website designed to convert</li>
+        <li>Scalable digital foundation for long-term success</li>
+      </ul>
+    </div>
+
+    <div class="cta-area">
+      <h3>Ready to build a website that actually works?</h3>
+      <p>Click below to get a free consultation on WhatsApp.</p>
+      <a 
+        href="https://wa.me/7877669632?text=Hello%2C%20I%E2%80%99m%20interested%20in%20a%20free%20website%20consultation.%20I%E2%80%99d%20like%20to%20discuss%20my%20business%20requirements%20and%20understand%20how%20a%20professional%20website%20can%20help%20my%20business%20grow."
+        class="cta-btn"
+        target="_blank"
+      >
+        Get a Free Consultation
+      </a>
+    </div>
+
+  </div>
+</section>
+<!-- PRICING -->
+<section id="pricing" data-aos="fade-up">
+<h2>Website <span>Packages & Pricing</span></h2>
+
+<div class="grid">
+
+<!-- CARD 1 -->
+<div class="card">
+<h3>Static Website</h3>
+<div class="stars">★★★★☆</div>
+<div class="price"><span class="old-price">₹10,000</span> ₹6,999 <span class="discount">(30% OFF)</span></div>
+<ul>
+<li>5–10 pages</li>
+<li>Responsive design</li>
+<li>SEO basics</li>
+<li>Fast load speed</li>
+</ul>
+<div class="buy-box">
+<p>Great starter plan.</p>
+<a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Static%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+</div>
+</div>
+
+<!-- CARD 2 -->
+<div class="card">
+<h3>Portfolio Website</h3>
+<div class="stars">★★★★☆</div>
+<div class="price"><span class="old-price">₹12,000</span> ₹7,999 <span class="discount">(33% OFF)</span></div>
+<ul>
+<li>Branding layout</li>
+<li>Gallery</li>
+<li>Lead forms</li>
+<li>SEO ready</li>
+</ul>
+<div class="buy-box">
+<p>Freelancer favorite.</p>
+<a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Portfolio%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+</div>
+</div>
+
+<!-- CARD 3 -->
+<div class="card">
+<h3>Business Website</h3>
+<div class="stars">★★★★★</div>
+<div class="price"><span class="old-price">₹20,000</span> ₹14,999 <span class="discount">(25% OFF)</span></div>
+<ul>
+<li>15 pages</li>
+<li>Lead funnels</li>
+<li>WhatsApp chat</li>
+<li>Analytics</li>
+</ul>
+<div class="buy-box">
+<p>🔥 Most Popular</p>
+<a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Business%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+</div>
+</div>
+
+<!-- CARD 4 -->
+<div class="card">
+<h3>Blog Website</h3>
+<div class="stars">★★★★☆</div>
+<div class="price"><span class="old-price">₹25,000</span> ₹17,999 <span class="discount">(28% OFF)</span></div>
+<ul>
+<li>CMS</li>
+<li>SEO plugin</li>
+<li>Security</li>
+<li>Training</li>
+</ul>
+<div class="buy-box">
+<p>Perfect for creators.</p>
+<a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Blog%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+</div>
+</div>
+
+<!-- CARD 5 -->
+<div class="card">
+<h3>Corporate Website</h3>
+<div class="stars">★★★★★</div>
+<div class="price"><span class="old-price">₹40,000</span> ₹29,999 <span class="discount">(25% OFF)</span></div>
+<ul>
+<li>Enterprise UI</li>
+<li>CMS</li>
+<li>SEO+</li>
+<li>Backups</li>
+</ul>
+<div class="buy-box">
+<p>Premium companies.</p>
+<a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Corporate%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a>
+</div>
+</div>
+
+<div class="card"> <h3>E-Commerce Store</h3> <div class="stars">★★★★★</div> <div class="price"><span class="old-price">₹1,50,000</span> ₹1,19,999 <span class="discount">(20% OFF)</span></div> <ul> <li>Payments</li> <li>Coupons</li> <li>Admin panel</li> <li>SSL</li> </ul> <div class="buy-box"><p>Top seller category.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20E-Commerce%20Store%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Booking Website</h3> <div class="stars">★★★★☆</div> <div class="price"><span class="old-price">₹1,00,000</span> ₹74,999 <span class="discount">(25% OFF)</span></div> <ul> <li>Calendar</li> <li>Payments</li> <li>Automation</li> <li>Staff tools</li> </ul> <div class="buy-box"><p>Hotels & clinics.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Booking%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>LMS Website</h3> <div class="stars">★★★★★</div> <div class="price"><span class="old-price">₹1,50,000</span> ₹1,09,999 <span class="discount">(27% OFF)</span></div> <ul> <li>Courses</li> <li>Certificates</li> <li>Payments</li> <li>Analytics</li> </ul> <div class="buy-box"><p>Coaching businesses.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20LMS%20Website%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Job Portal</h3> <div class="stars">★★★★☆</div> <div class="price"><span class="old-price">₹1,50,000</span> ₹1,19,000 <span class="discount">(21% OFF)</span></div> <ul> <li>Listings</li> <li>Panels</li> <li>Search</li> <li>Moderation</li> </ul> <div class="buy-box"><p>Recruitment systems.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Job%20Portal%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Classifieds</h3> <div class="stars">★★★★☆</div> <div class="price"><span class="old-price">₹80,000</span> ₹59,999 <span class="discount">(25% OFF)</span></div> <ul> <li>Ads</li> <li>Search</li> <li>Images</li> <li>SEO</li> </ul> <div class="buy-box"><p>Buy & sell.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Classifieds%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Real Estate</h3> <div class="stars">★★★★★</div> <div class="price"><span class="old-price">₹80,000</span> ₹62,999 <span class="discount">(21% OFF)</span></div> <ul> <li>Maps</li> <li>Filters</li> <li>Leads</li> <li>Agents</li> </ul> <div class="buy-box"><p>High conversion.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Real%20Estate%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Marketplace</h3> <div class="stars">★★★★★</div> <div class="price"><span class="old-price">₹3,00,000</span> ₹2,19,000 <span class="discount">(27% OFF)</span></div> <ul> <li>Multi-vendor</li> <li>Commission</li> <li>Split pay</li> <li>Disputes</li> </ul> <div class="buy-box"><p>Enterprise platform.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Marketplace%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Community / Forum</h3> <div class="stars">★★★★☆</div> <div class="price"><span class="old-price">₹60,000</span> ₹44,999 <span class="discount">(25% OFF)</span></div> <ul> <li>Profiles</li> <li>Boards</li> <li>Messaging</li> <li>Moderation</li> </ul> <div class="buy-box"><p>Audience builders.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Community%20Forum%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> <div class="card"> <h3>Custom Web Application</h3> <div class="stars">★★★★★</div> <div class="price"><span class="old-price">₹8,00,000</span> ₹6,49,000 <span class="discount">(18% OFF)</span></div> <ul> <li>Automation</li> <li>Dashboards</li> <li>APIs</li> <li>Cloud</li> </ul> <div class="buy-box"><p>Enterprise systems.</p> <a href="https://wa.me/7877669632?text=Hello%2C%20I%20am%20interested%20in%20the%20Custom%20Web%20Application%20plan." target="_blank" class="whatsapp-btn">Chat on WhatsApp</a> </div> </div> </div> </section>
+
+<!-- Fully Custom Websites Section -->
+<section id="custom-websites" style="font-family: 'Poppins', sans-serif; padding: 60px 20px; background-color: #f9f9f9;">
+  <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+
+    <!-- Heading -->
+    <h2 style="font-size: 2.5em; font-weight: 700; color: #111; margin-bottom: 30px;">
+      Fully Custom Websites – Tailored Just for Your Business
+    </h2>
+
+    <!-- Paragraph 1 -->
+    <p style="font-size: 1.1em; color: #333; line-height: 1.8; margin-bottom: 20px;">
+      We specialize in delivering <strong>high-end, fully customizable websites</strong> designed to meet the unique needs of modern businesses. From <strong>advanced web architecture</strong> and <strong>intelligent automation features</strong> to <strong>scalable and responsive designs</strong>, every website we create is built with <strong>performance, security, flexibility, and long-term growth</strong> in mind.
+    </p>
+
+    <!-- Paragraph 2 -->
+    <p style="font-size: 1.1em; color: #333; line-height: 1.8; margin-bottom: 20px;">
+      Our team follows a <strong>strategic, research-driven approach</strong>—deeply understanding your business goals, market position, and technical requirements to design a website that truly sets you apart. Whether you are a <strong>startup aiming to launch a powerful digital presence</strong> or an <strong>established enterprise seeking to modernize your website</strong>, we ensure <strong>seamless execution, clean architecture, future-proof technology</strong>, and <strong>world-class user experiences</strong>.
+    </p>
+
+    <!-- Paragraph 3 -->
+    <p style="font-size: 1.1em; color: #333; line-height: 1.8; margin-bottom: 20px;">
+      We emphasize <strong>innovation, transparency, and quality control</strong> at every stage of development. Through <strong>structured workflows, rigorous testing, and continuous optimization</strong>, we guarantee that the final website not only meets expectations but <strong>exceeds them</strong>. With us, you gain a <strong>long-term technology partner</strong> dedicated to delivering <strong>measurable results, operational efficiency, and sustainable online success</strong>.
+    </p>
+
+    <!-- Payment Terms Heading -->
+    <h3 style="font-size: 1.5em; font-weight: 600; color: #111; margin: 30px 0 10px;">
+      Payment Terms
+    </h3>
+
+    <!-- Payment Paragraph -->
+    <p style="font-size: 1.1em; color: #333; line-height: 1.8; margin-bottom: 40px;">
+      To maintain clarity and commitment, we follow a <strong>transparent payment structure</strong>: <strong>50% advance</strong> before project initiation and the remaining <strong>50% upon successful website completion</strong>.
+    </p>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/7877669632?text=I%20want%20more%20details%20about%20a%20fully%20custom%20website" 
+       target="_blank" 
+       style="display: inline-flex; align-items: center; background-color: #25D366; color: #fff; font-weight: 600; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-size: 1.1em; transition: background 0.3s;">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" style="width: 24px; height: 24px; margin-right: 10px;">
+      Chat on WhatsApp
+    </a>
+
+  </div>
+</section>
+
+
+<!-- TRUST -->
+<section id="trust" data-aos="fade-up">
+<h2>Payment & <span>Trust Policy</span></h2>
+
+<div class="trust-grid">
+
+<div class="trust-box">
+<h3>Transparent Payment</h3>
+<p>50% advance before work starts and 50% after project completion.</p>
+</div>
+
+<div class="trust-box">
+<h3>Client-First Process</h3>
+<p>Clear milestones, approvals & communication at every stage.</p>
+</div>
+
+<div class="trust-box">
+<h3>Secure Development</h3>
+<p>Best practices for security, performance & scalability.</p>
+</div>
+
+<div class="trust-box">
+<h3>Growth-Focused</h3>
+<p>Strategy guidance beyond just development.</p>
+</div>
+
+</div>
+</section>
+
+
+<footer>© 2026 Daksh Sen. All Rights Reserved.</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({duration:900,once:true});</script>
+
+</body>
+</html>
